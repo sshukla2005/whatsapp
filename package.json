@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-clone",
+  "version": "1.0.0",
+  "description": "A Node.js application using Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+    // Add any other packages your app needs here (e.g., body-parser, socket.io, etc.)
+  }
+}
